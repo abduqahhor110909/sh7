@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+.box{
+    margin-top: 30px;
+    width: 800px;
+    height: 500px;
+    text-align: center;
+   
+    
+}
+.h11{
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.ppp{
+    margin-top: 15px;
+    font-size: 20px;
+    color: grey;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.inn{
+    margin-top: 40px;
+    width: 300px;
+    height: 50px;
+    border: 3px solid grey;
+    border-radius: 5px;
+
+}
+.des{
+    margin-top: 30px;
+    width: 600px;
+    height: 110px;
+    border: 3px solid grey;
+    border-radius: 5px;
+}
+.btn{
+    margin-top: 30px;
+    width: 150px;
+    height: 50px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    background-color: rgb(29, 43, 196);
+    color: white;
+}
